@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "question": "What is the official tagline of OJ Solutions M&A?",
+    "options": [
+      "Bridging Businesses, Building Success",
+      "Your Trusted Partner in M&A",
+      "Innovating Tomorrow’s Enterprises",
+      "Connecting Global Opportunities"
+    ],
+    "answer": "Your Trusted Partner in M&A"
+  },
+  {
+    "id": 2,
+    "question": "Who is the founder and managing director of OJ Solutions?",
+    "options": ["Craig Wilcox", "Dave Brown", "Jonathan Olu", "Felicia Smart"],
+    "answer": "Jonathan Olu"
+  },
+  {
+    "id": 3,
+    "question": "Which of these is NOT one of the OJ Solutions Group brands?",
+    "options": [
+      "ProjectCareerUK",
+      "CyberNet Learning",
+      "iRateMovies",
+      "Prime Consulting Partners"
+    ],
+    "answer": "Prime Consulting Partners"
+  },
+  {
+    "id": 4,
+    "question": "What is the main focus area of OJ Solutions?",
+    "options": [
+      "Hospitality and catering",
+      "IT Project Management and M&A Delivery",
+      "Real Estate and Development",
+      "Event Planning and Media"
+    ],
+    "answer": "IT Project Management and M&A Delivery"
+  },
+  {
+    "id": 5,
+    "question": "Which of the following best describes the ProjectCareerUK programme?",
+    "options": [
+      "A three-month project management bootcamp with live project experience",
+      "A course for developers to learn coding",
+      "A podcast series on leadership",
+      "A financial literacy training"
+    ],
+    "answer": "A three-month project management bootcamp with live project experience"
+  },
+  {
+    "id": 6,
+    "question": "What’s the name of OJ Solutions’ cybersecurity training brand?",
+    "options": [
+      "NetSecure Academy",
+      "CyberNet Learning",
+      "SecureIT Pro",
+      "TechDefence Academy"
+    ],
+    "answer": "CyberNet Learning"
+  },
+  {
+    "id": 7,
+    "question": "Which major organisation did OJ Solutions deliver a digital and infrastructure assessment project for?",
+    "options": ["Bank of America", "Barclays", "Shell", "Google"],
+    "answer": "Bank of America"
+  },
+  {
+    "id": 8,
+    "question": "What is the name of the radio show launched by Jonathan Olu?",
+    "options": [
+      "The CaptainJon Show",
+      "OJ to the World",
+      "Inspire and Grow",
+      "M&A Talks Live"
+    ],
+    "answer": "OJ to the World"
+  },
+  {
+    "id": 9,
+    "question": "What phrase best captures OJ Solutions’ culture and mission?",
+    "options": [
+      "Do it fast, do it now.",
+      "Building impact through innovation, people, and delivery.",
+      "Work hard, rest later.",
+      "Tech for Tech’s sake."
+    ],
+    "answer": "Building impact through innovation, people, and delivery."
+  },
+  {
+    "id": 10,
+    "question": "What fun nickname do people often use for Jonathan Olu?",
+    "options": ["BossJ", "CaptainJon", "Big OJ", "Mr. PM"],
+    "answer": "CaptainJon"
+  }
+]
